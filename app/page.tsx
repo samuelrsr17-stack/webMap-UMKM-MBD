@@ -952,7 +952,7 @@ export default function HomePage() {
           {!supabase && (
             <div className="setup-notice" role="status">
               <Database size={19} />
-              <div><strong>Hubungkan Supabase untuk mulai menyimpan.</strong><p>Salin <code>.env.example</code> menjadi <code>.env.local</code>, isi URL dan anon key Supabase, lalu jalankan migrasi database.</p></div>
+              <div><strong>Hubungkan Supabase untuk mulai menyimpan.</strong><p>Salin <code>.env.example</code> menjadi <code>.env.local</code>, isi URL dan publishable key Supabase, lalu jalankan migrasi database.</p></div>
             </div>
           )}
           {supabase && authChecked && (!session || (adminChecked && !isAdmin)) && (
